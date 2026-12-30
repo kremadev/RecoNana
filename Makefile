@@ -1,5 +1,5 @@
 CFLAGS=-Wall -Wextra
-OUT=recobana
+OUT=reconana
 OBJS=main.o args.o
 LDLIBS=-lm
 

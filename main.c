@@ -45,6 +45,7 @@ int main(int ac, char **av) {
 	args_add_argument("-V", "--version", &args[ARGS_VERSION], 0);
 	args_add_argument("-t", "--train", &args[ARGS_TRAIN], 1);
 	args_add_argument("-f", "--file", &args[ARGS_FILE], 1);
+	args_check_arguments(ac, av);
 	if (args[ARGS_HELP]) {
 		printf("usage: %s -f [IMAGE]  # detects banana\n\t -h / --help  # to print this\n\t -V / --version  # to print the version\n\t -t / --train  # to train it on images\n", av[0]);
 		return 0;
