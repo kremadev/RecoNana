@@ -1,4 +1,7 @@
-# -- RecoNana --
+<p align="center">
+	<img src="assets/logo.svg" alt="RecoNana">
+</p>
+
 RecoNana is a small application that reads a 128 by 128 image and decides if its a banana or not.
 
 ## How to use it?
