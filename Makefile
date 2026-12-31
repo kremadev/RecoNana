@@ -1,4 +1,4 @@
-CFLAGS=-Wall -Wextra
+CFLAGS=-O3 -march=native -Wall -Wextra
 OUT=reconana
 OBJS=main.o args.o
 LDLIBS=-lm

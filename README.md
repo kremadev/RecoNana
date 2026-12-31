@@ -57,7 +57,7 @@ toward 0.
 
 ## Not just bananas
 
-Nothing about the network is actually banana-specific. Point `-t` at two folders
+Nothing about the network is actually banana-specific. Point `-t` at images
 of your own, one of the thing you want and one of everything else, and it'll
 learn to tell those apart instead. Bananas are just the default mascot.
 

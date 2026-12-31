@@ -1,4 +1,5 @@
-training_data/
 *.o
+dataset
 reconana
-training_data/
+models
+train.sh
